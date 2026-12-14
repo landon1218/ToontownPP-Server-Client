@@ -41,11 +41,43 @@ class BattlePlace(Place.Place):
         Place.Place.exitWalk(self)
         self.ignore('enterBattle')
 
+    # A Cog collision parks the player in WaitForBattle until the AI answers
+    # with a battle or a denyBattle.  Nothing else ever leaves this state, so a
+    # request the AI dropped, or a battle generate the client never received
+    # (Astron drops late interest generates), froze the Toon for good.  If no
+    # answer arrives in time, give control back.  A battle that does arrive
+    # later still works: 'walk' may transition to 'battle'.
+    WaitForBattleTimeout = ConfigVariableDouble('battle-request-timeout', 8.0)
+
+    def _getWaitForBattleTaskName(self):
+        return 'waitForBattleTimeout-%s' % id(self)
+
     def enterWaitForBattle(self):
         base.localAvatar.b_setAnimState('neutral', 1)
+        taskName = self._getWaitForBattleTaskName()
+        taskMgr.remove(taskName)
+        timeout = self.WaitForBattleTimeout.getValue()
+        if timeout > 0:
+            taskMgr.doMethodLater(timeout, self._handleWaitForBattleTimeout, taskName)
 
     def exitWaitForBattle(self):
-        pass
+        taskMgr.remove(self._getWaitForBattleTaskName())
+
+    def _handleWaitForBattleTimeout(self, task):
+        fsm = getattr(self, 'fsm', None)
+        if fsm is None:
+            return task.done
+        currentState = fsm.getCurrentState()
+        if currentState is None or currentState.getName() != 'WaitForBattle':
+            return task.done
+        battleId = getattr(base.localAvatar, 'battleId', 0)
+        self.notify.warning(
+            'No battle or denyBattle arrived %0.1fs after a battle request '
+            '(zone %s, battleId %s, battle visible: %s); returning to walk.' %
+            (self.WaitForBattleTimeout.getValue(), self.zoneId, battleId,
+             bool(battleId) and battleId in base.cr.doId2do))
+        self.setState('walk')
+        return task.done
 
     def enterBattle(self, event):
         if base.config.GetBool('want-qa-regression', 0):

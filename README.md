@@ -118,6 +118,7 @@ Astron and server process at once.
 | Account creation asks for a key | Make one (step 4) or turn keys off in `etc\Configrc.prc`. |
 | Black screen or missing models | Make sure `resources\phase_3` … `resources\phase_13` exist. |
 | A port is already in use | Another copy of the server is running. Run `win32\Kill_Toontown_Server_Processes.bat`. |
+| Doors, Cogs or battles missing after changing zones; Toon frozen after touching a Cog | The Astron log shows `Interest operation timed out; forcing.` and `Received object entrance into interest with unknown context`: the server was too slow to send the zone's objects, and Astron drops the late ones. Raise `tuning: interest_timeout` (milliseconds) under the `clientagent` role in `astron\config\astrond.yml` and restart Astron. |
 
 Server logs are written to `logs\` and `astron\logs\`. Client logs are also written to `logs\`.
 

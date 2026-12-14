@@ -47,6 +47,15 @@ roles:
           relocate: true
           add_interest: enabled
           heartbeat_timeout: 60000
+      # Astron's default interest_timeout is 500 ms.  When a zone's objects
+      # take longer than that to arrive (busy districts, many bots), Astron
+      # finishes the interest early and silently DROPS every object that
+      # arrives afterwards ("Received object entrance into interest with
+      # unknown context").  The client then never sees those doors, suit
+      # planners, battles, etc. until it leaves and re-enters the zone.
+      # Normal interests still finish as soon as all objects have arrived.
+      tuning:
+          interest_timeout: 5000
       channels:
           min: 1000000000
           max: 1009999999

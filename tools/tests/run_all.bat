@@ -44,6 +44,11 @@ echo === Elevator lifecycle ===
 "%PPYTHON%" "%TESTS%\test_elevator_lifecycle.py"
 if errorlevel 1 goto fail
 
+echo.
+echo === Door reset and battle-request recovery ===
+"%PPYTHON%" "%TESTS%\test_door_battle_request_recovery.py"
+if errorlevel 1 goto fail
+
 echo === Linux server controller ===
 "%PPYTHON%" "%TESTS%\test_linux_server_control.py"
 if errorlevel 1 goto fail

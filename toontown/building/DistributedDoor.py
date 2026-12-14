@@ -86,10 +86,17 @@ class DistributedDoor(DistributedObject, DelayDeletable):
         self.ignore('clearOutToonInterior')
         self.fsm.request('off')
         self.exitDoorFSM.request('off')
+        self.finishAllTracks()
+        # finishAllTracks() jumps an interrupted open/opening track to its end,
+        # which leaves the door swung open with the black doorFrameHole shown.
+        # The street/playground geometry outlives this object, and the next
+        # generate starts in 'closed' (whose enter is a no-op), so the door
+        # stayed black until something re-animated it.  Close it visually here,
+        # while the cached building is still available.
+        self.resetDoorVisuals()
         if 'building' in self.__dict__:
             del self.building
 
-        self.finishAllTracks()
         self.avatarIDList = []
         self.avatarExitIDList = []
         if hasattr(self, 'tempDoorNodePath'):
@@ -212,6 +219,12 @@ class DistributedDoor(DistributedObject, DelayDeletable):
             self.bHasFlat = not self.findDoorNode('door*flat', True).isEmpty()
 
         self.hideDoorParts()
+        # Geometry left open by an earlier generate of this door (see disable)
+        # would otherwise stay open behind a 'closed' state.
+        if self.fsm.getCurrentState().getName() in ('off', 'closed'):
+            self.resetDoorVisuals(right=True, left=False)
+        if self.exitDoorFSM.getCurrentState().getName() in ('off', 'closed'):
+            self.resetDoorVisuals(right=False, left=True)
         self.setTriggerName()
         self.accept(self.getEnterTriggerEvent(), self.doorTrigger)
         self.acceptOnce('clearOutToonInterior', self.doorTrigger)
@@ -703,3 +716,50 @@ class DistributedDoor(DistributedObject, DelayDeletable):
     def hideIfHasFlat(self, node):
         if self.bHasFlat:
             node.hide()
+
+    def resetDoorVisuals(self, right=True, left=True):
+        """Put a door that was left swung open back into its closed pose.
+
+        Only a door that visibly looks open (its black frame hole shown, or the
+        swinging door turned away from the door origin) is touched, so a
+        correctly closed door is never moved.  Uses only the cached building:
+        this runs from disable(), when the hood loader may already be gone.
+        """
+        if getattr(self, 'doorType', None) == DoorTypes.EXT_ANIM_STANDARD:
+            # Animated buildings drive their doors through actor joints.
+            return
+
+        building = self.__dict__.get('building')
+        if building is None or building.isEmpty() or not hasattr(self, 'bHasFlat'):
+            return
+
+        try:
+            otherNP = self.getDoorNodePath()
+        except Exception:
+            otherNP = None
+        if otherNP is not None and otherNP.isEmpty():
+            otherNP = None
+
+        sides = []
+        if right:
+            sides.append(('rightDoor', 'doorFrameHoleRight'))
+        if left:
+            sides.append(('leftDoor', 'doorFrameHoleLeft'))
+
+        for doorName, holeName in sides:
+            door = self.findDoorNode(doorName)
+            hole = self.findDoorNode(holeName)
+            holeShown = not hole.isEmpty() and not hole.node().isOverallHidden()
+            doorTurned = False
+            if not door.isEmpty() and otherNP is not None:
+                # The open tracks swing a door to +/-100 degrees.
+                doorTurned = 1.0 < abs(door.getHpr(otherNP)[0]) < 170.0
+            if not holeShown and not doorTurned:
+                continue
+
+            if not door.isEmpty():
+                if otherNP is not None:
+                    door.setHpr(otherNP, 0, 0, 0)
+                self.hideIfHasFlat(door)
+            if not hole.isEmpty():
+                hole.hide()
