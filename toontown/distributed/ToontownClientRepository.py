@@ -801,7 +801,11 @@ class ToontownClientRepository(OTPClientRepository.OTPClientRepository):
             for obj in delayDeleteLeaks:
                 s += '\n  could not delete %s (%s), delayDeletes=%s' % (safeRepr(obj), itype(obj), obj.getDelayDeleteNames())
 
-            self.notify.error(s)
+            # notify.error raises, which killed the client in the middle of a
+            # zone change.  These objects are already out of doId2do and finish
+            # deleting when their last DelayDelete is released, so report the
+            # leak instead of crashing.
+            self.notify.warning(s)
         if isNotLive:
             self.notify.info('dumpAllSubShardObjects: doIds left: %s' % list(self.doId2do.keys()))
 

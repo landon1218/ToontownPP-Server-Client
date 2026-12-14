@@ -12,6 +12,7 @@ from toontown.building import FADoorCodes
 from . import DistributedSuitBaseAI
 from toontown.hood import ZoneUtil
 import random
+import traceback
 
 class DistributedSuitAI(DistributedSuitBaseAI.DistributedSuitBaseAI):
     SUIT_BUILDINGS = simbase.config.GetBool('want-suit-buildings', 1)
@@ -59,8 +60,22 @@ class DistributedSuitAI(DistributedSuitBaseAI.DistributedSuitBaseAI):
         return self.legList.isPointInRange(point, elapsed - self.sp.PATH_COLLISION_BUFFER, elapsed + self.sp.PATH_COLLISION_BUFFER)
 
     def requestBattle(self, x, y, z, h, p, r):
+        # The client sits in WaitForBattle until it hears a battle or a
+        # denyBattle back, so every path out of here must answer it.
         toonId = self.air.getAvatarIdFromSender()
+        try:
+            self.__requestBattle(toonId, x, y, z, h, p, r)
+        except Exception:
+            self.notify.warning('requestBattle from toon %s on suit %s failed; denying.\n%s' %
+                                (toonId, self.doId, traceback.format_exc()))
+            self.d_denyBattle(toonId)
+
+    def __requestBattle(self, toonId, x, y, z, h, p, r):
         if self.air.doId2do.get(toonId) == None:
+            self.d_denyBattle(toonId)
+            return
+        if not self.sp:
+            self.d_denyBattle(toonId)
             return
         if self.pathState == 3:
             pass

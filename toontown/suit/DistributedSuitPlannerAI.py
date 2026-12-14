@@ -1438,14 +1438,15 @@ class DistributedSuitPlannerAI(DistributedObjectAI.DistributedObjectAI, SuitPlan
         if canonicalZoneId not in self.battlePosDict:
             return 0
         toon = self.air.doId2do.get(toonId)
+        if toon is None:
+            return 0
         if toon.getBattleId() > 0:
             self.notify.warning('We tried to request a battle when the toon was already in battle')
             return 0
-        if toon:
-            if hasattr(toon, 'doId'):
-                print((
-                 'Setting toonID ', toonId))
-                toon.b_setBattleId(toonId)
+        if hasattr(toon, 'doId'):
+            print((
+             'Setting toonID ', toonId))
+            toon.b_setBattleId(toonId)
         pos = self.battlePosDict[canonicalZoneId]
         interactivePropTrackBonus = -1
         if simbase.config.GetBool('props-buff-battles', True) and canonicalZoneId in self.cellToGagBonusDict:
@@ -1455,7 +1456,20 @@ class DistributedSuitPlannerAI(DistributedObjectAI.DistributedObjectAI, SuitPlan
                 holidayId = trackToHolidayDict[tentativeBonusTrack]
                 if simbase.air.holidayManager.isHolidayRunning(holidayId) and simbase.air.holidayManager.getCurPhase(holidayId) >= 1:
                     interactivePropTrackBonus = tentativeBonusTrack
-        self.battleMgr.newBattle(zoneId, zoneId, pos, suit, toonId, self.__battleFinished, self.SuitHoodInfo[self.hoodInfoIdx][self.SUIT_HOOD_INFO_SMAX], interactivePropTrackBonus)
+        try:
+            self.battleMgr.newBattle(zoneId, zoneId, pos, suit, toonId, self.__battleFinished, self.SuitHoodInfo[self.hoodInfoIdx][self.SUIT_HOOD_INFO_SMAX], interactivePropTrackBonus)
+        finally:
+            # battleId == toonId is only the placeholder set above; joining a
+            # battle replaces it with the battle's doId.  If a battle already
+            # in this cell refused the toon, the placeholder used to stay set,
+            # and every later Cog refused this toon as "already in battle".
+            if toon.getBattleId() == toonId:
+                toon.b_setBattleId(0)
+                joined = False
+            else:
+                joined = True
+        if not joined:
+            return 0
         for currOther in self.zoneInfo[zoneId]:
             self.notify.debug('Found suit %d in this new battle zone %d' % (currOther.getDoId(), zoneId))
             if currOther != suit:
