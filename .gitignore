@@ -2,10 +2,9 @@
 *.pyo
 *.pyd
 *.log
-resources/
-news/
-sign/
-whitelist/
+/news/
+/sign/
+/whitelist/
 *.so
 *.DS_Store
 *.jpg
@@ -23,8 +22,7 @@ errorCode
 
 # ===== Toontown all-in-one repo exclusions =====
 
-# Large game assets/resources are intentionally NOT stored in this code repo.
-/resources/
+# Game resources (phase files) ARE stored in this repo; local caches are not.
 /screenshots/
 
 # Python bytecode / caches
@@ -95,3 +93,8 @@ Thumbs.db
 /useropt.json
 /custom_toon_anims.json
 *.blend1
+
+# ===== Game resources =====
+!/resources/**/*.jpg
+/resources/.toon_anim_cache/
+/resources/Resources tree -f.txt

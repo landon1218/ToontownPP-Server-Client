@@ -20,12 +20,11 @@ Panda3D 1.11 runtime, server-side Toon bots, and the editing tools used to build
 ## Requirements
 
 * Windows 10/11 x64 (Linux/macOS scripts are included but less tested)
-* The Toontown resources (phase files) extracted into `resources/` —
-  use the [Open Toontown resources](https://github.com/open-toontown/resources) repository.
+* Nothing extra: the game resources (phase files) are included in `resources/`.
 
 ## Running locally (Windows)
 
-1. Clone this repository and put the resources in `resources/`.
+1. Clone this repository (resources are included).
 2. Start the servers: `win32\Launch Servers.bat`
    (or individually: `start_astron_server.bat`, `start_uberdog_server.bat`, `start_ai_server.bat`).
 3. Start the game: `win32\start_game.bat` (add `login` to show the login screen).
