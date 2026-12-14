@@ -1,0 +1,4 @@
+#!/bin/sh
+script=$(readlink -f -- "$0") || exit 1
+cd "$(dirname "$script")" || exit 1
+exec python3 linux/server_control.py stop

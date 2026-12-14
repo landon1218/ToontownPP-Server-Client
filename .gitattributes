@@ -1,0 +1,4 @@
+linux/*.sh text eol=lf
+/setup-linux.sh text eol=lf
+/run text eol=lf
+/stop text eol=lf
