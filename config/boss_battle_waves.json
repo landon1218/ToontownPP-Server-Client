@@ -1,0 +1,3178 @@
+{
+  "bosses": {
+    "bossbot_ceo": {
+      "battle_phases": {
+        "1": {
+          "default_revives": 0,
+          "default_skelecog": false,
+          "display_name": "Phase 1 - Waiter Battle",
+          "enabled": true,
+          "toon_groups": {
+            "1": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "tbc"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 2,
+                  "join_chance": 18,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 28,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 40,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 52,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 64,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 76,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 88,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "tbc"
+                }
+              ]
+            },
+            "2": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 3,
+                  "join_chance": 14,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 24,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 36,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 48,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 60,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 72,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 84,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 94,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "tbc"
+                }
+              ]
+            },
+            "3": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 4,
+                  "join_chance": 12,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 22,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 34,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 46,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 58,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 70,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 82,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 92,
+                  "level": 14,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "tbc"
+                }
+              ]
+            },
+            "4": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 15,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 4,
+                  "join_chance": 10,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 5,
+                  "join_chance": 20,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 32,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 44,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 56,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 68,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 3,
+                  "join_chance": 80,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 92,
+                  "level": 14,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 3,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "tbc"
+                }
+              ]
+            }
+          }
+        },
+        "3": {
+          "default_revives": 1,
+          "default_skelecog": true,
+          "display_name": "Phase 3 - Diner Battle",
+          "enabled": true,
+          "toon_groups": {
+            "1": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 15,
+                  "suit": "tbc"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 2,
+                  "join_chance": 14,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 24,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 36,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 48,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 60,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 74,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 88,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "tbc"
+                }
+              ]
+            },
+            "2": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 15,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 3,
+                  "join_chance": 12,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 22,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 34,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 46,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 58,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 70,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 82,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 92,
+                  "level": 14,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 3,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "tbc"
+                }
+              ]
+            },
+            "3": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 15,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 4,
+                  "join_chance": 10,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 20,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 32,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 44,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 56,
+                  "level": 15,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 68,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 3,
+                  "join_chance": 80,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 90,
+                  "level": 14,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 4,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "tbc"
+                }
+              ]
+            },
+            "4": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 15,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 1,
+                  "level": 15,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "revives": 2,
+                  "suit": "tbc",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 4,
+                  "join_chance": 8,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 5,
+                  "join_chance": 18,
+                  "level": 13,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 30,
+                  "level": 14,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 5,
+                  "join_chance": 42,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 54,
+                  "level": 15,
+                  "suit": "tbc"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 66,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 3,
+                  "join_chance": 78,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 3,
+                  "join_chance": 90,
+                  "level": 14,
+                  "revives": 1,
+                  "suit": "tbc",
+                  "v2": true
+                },
+                {
+                  "count": 4,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "tbc"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "dept": "c",
+      "display_name": "Bossbot CEO",
+      "enabled": true
+    },
+    "cashbot_cfo": {
+      "battle_phases": {
+        "1": {
+          "default_revives": 0,
+          "default_skelecog": false,
+          "display_name": "Phase 1 - Vault Battle",
+          "enabled": true,
+          "toon_groups": {
+            "1": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "rb"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 25,
+                  "level": 9,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 35,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 40,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 42,
+                  "level": 11,
+                  "revives": 1,
+                  "suit": "rb",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 55,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 62,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 75,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 14,
+                  "suit": "rb"
+                }
+              ]
+            },
+            "2": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "rb"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 2,
+                  "join_chance": 20,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 35,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 50,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 62,
+                  "level": 13,
+                  "suit": "rb"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 72,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 85,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 92,
+                  "level": 14,
+                  "suit": "rb"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                }
+              ]
+            },
+            "3": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "rb"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 2,
+                  "join_chance": 18,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 30,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 45,
+                  "level": 13,
+                  "suit": "rb"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 58,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 70,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 82,
+                  "level": 14,
+                  "suit": "rb"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 92,
+                  "level": 10,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "rb",
+                  "v2": true
+                }
+              ]
+            },
+            "4": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "rb"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "rb"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 3,
+                  "join_chance": 15,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 28,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 40,
+                  "level": 13,
+                  "suit": "rb"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 52,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 64,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 76,
+                  "level": 14,
+                  "suit": "rb"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 86,
+                  "level": 11,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 94,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "rb",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "rb"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "dept": "m",
+      "display_name": "Cashbot CFO",
+      "enabled": true
+    },
+    "lawbot_cj": {
+      "battle_phases": {
+        "1": {
+          "default_revives": 0,
+          "default_skelecog": false,
+          "display_name": "Phase 1 - Cog Battle",
+          "enabled": true,
+          "toon_groups": {
+            "1": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "bw"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 2,
+                  "join_chance": 22,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 34,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 48,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 60,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 74,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 88,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                }
+              ]
+            },
+            "2": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 2,
+                  "join_chance": 18,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 32,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 46,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 58,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 70,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 82,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 92,
+                  "level": 11,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "bw",
+                  "v2": true
+                }
+              ]
+            },
+            "3": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 3,
+                  "join_chance": 15,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 28,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 40,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 52,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 64,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 76,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 86,
+                  "level": 11,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 94,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "bw",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "bw"
+                }
+              ]
+            },
+            "4": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "bw",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 3,
+                  "join_chance": 12,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 24,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 36,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 48,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 60,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 72,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 82,
+                  "level": 11,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 92,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "bw",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "bw"
+                }
+              ]
+            }
+          }
+        },
+        "2": {
+          "default_revives": 0,
+          "default_skelecog": true,
+          "display_name": "Phase 2 - Skelecog Battle",
+          "enabled": true,
+          "toon_groups": {
+            "1": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 2,
+                  "join_chance": 18,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 30,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 42,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 56,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 68,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 80,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 92,
+                  "level": 11,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "bw"
+                }
+              ]
+            },
+            "2": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 3,
+                  "join_chance": 15,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 26,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 38,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 50,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 62,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 74,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 86,
+                  "level": 11,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 94,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "bw",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "bw"
+                }
+              ]
+            },
+            "3": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "bw",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 3,
+                  "join_chance": 12,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 24,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 36,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 48,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 60,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 74,
+                  "level": 11,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 86,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "bw",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 94,
+                  "level": 14,
+                  "revives": 1,
+                  "suit": "bw",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "bw"
+                }
+              ]
+            },
+            "4": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 15,
+                  "suit": "bw"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "bw",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 4,
+                  "join_chance": 10,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 20,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 32,
+                  "level": 13,
+                  "suit": "bw"
+                },
+                {
+                  "count": 4,
+                  "join_chance": 44,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 56,
+                  "level": 14,
+                  "suit": "bw"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 68,
+                  "level": 11,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 80,
+                  "level": 13,
+                  "revives": 1,
+                  "suit": "bw",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 92,
+                  "level": 14,
+                  "revives": 1,
+                  "suit": "bw",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 100,
+                  "level": 15,
+                  "suit": "bw"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "dept": "l",
+      "display_name": "Lawbot CJ",
+      "enabled": true
+    },
+    "lawbot_field_office": {
+      "battle_phases": {
+        "1": {
+          "default_revives": 0,
+          "default_skelecog": false,
+          "display_name": "Phase 1 - Entry Wave",
+          "enabled": true,
+          "toon_groups": {
+            "1": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 55,
+                  "level": 9,
+                  "suit": "random"
+                }
+              ]
+            },
+            "2": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 40,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 80,
+                  "level": 11,
+                  "suit": "random"
+                }
+              ]
+            },
+            "3": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 35,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 65,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 90,
+                  "level": 11,
+                  "suit": "random"
+                }
+              ]
+            },
+            "4": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 30,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 55,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 95,
+                  "level": 12,
+                  "suit": "random"
+                }
+              ]
+            }
+          }
+        },
+        "2": {
+          "default_revives": 0,
+          "default_skelecog": false,
+          "display_name": "Phase 2 - Boss Floor Wave",
+          "enabled": true,
+          "toon_groups": {
+            "1": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "level": 8,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 40,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 10,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 11,
+                  "suit": "le"
+                }
+              ]
+            },
+            "2": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 30,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 55,
+                  "level": 10,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 90,
+                  "level": 11,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 11,
+                  "suit": "le"
+                }
+              ]
+            },
+            "3": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 25,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 45,
+                  "level": 10,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 60,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 11,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 85,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 95,
+                  "level": 11,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 12,
+                  "suit": "le"
+                }
+              ]
+            },
+            "4": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 20,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 35,
+                  "level": 10,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 50,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 62,
+                  "level": 11,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 72,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 82,
+                  "level": 11,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 90,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 96,
+                  "level": 12,
+                  "suit": "le"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 12,
+                  "suit": "le"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "dept": "l",
+      "display_name": "Lawbot Field Office",
+      "enabled": true
+    },
+    "sellbot_field_office": {
+      "battle_phases": {
+        "1": {
+          "default_revives": 0,
+          "default_skelecog": false,
+          "display_name": "Phase 1 - Entry Wave",
+          "enabled": true,
+          "toon_groups": {
+            "1": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 55,
+                  "level": 9,
+                  "suit": "random"
+                }
+              ]
+            },
+            "2": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 40,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 80,
+                  "level": 11,
+                  "suit": "random"
+                }
+              ]
+            },
+            "3": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 35,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 65,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 90,
+                  "level": 11,
+                  "suit": "random"
+                }
+              ]
+            },
+            "4": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 30,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 55,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 95,
+                  "level": 12,
+                  "suit": "random"
+                }
+              ]
+            }
+          }
+        },
+        "2": {
+          "default_revives": 0,
+          "default_skelecog": false,
+          "display_name": "Phase 2 - Boss Floor Wave",
+          "enabled": true,
+          "toon_groups": {
+            "1": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "level": 8,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 40,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 10,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 11,
+                  "suit": "ms"
+                }
+              ]
+            },
+            "2": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 30,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 55,
+                  "level": 10,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 90,
+                  "level": 11,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 11,
+                  "suit": "ms"
+                }
+              ]
+            },
+            "3": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 25,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 45,
+                  "level": 10,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 60,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 11,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 85,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 95,
+                  "level": 11,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 12,
+                  "suit": "ms"
+                }
+              ]
+            },
+            "4": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 20,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 35,
+                  "level": 10,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 50,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 62,
+                  "level": 11,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 72,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 82,
+                  "level": 11,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 90,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 96,
+                  "level": 12,
+                  "suit": "ms"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 100,
+                  "level": 12,
+                  "suit": "ms"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "dept": "s",
+      "display_name": "Sellbot Field Office",
+      "enabled": true
+    },
+    "sellbot_vp": {
+      "battle_phases": {
+        "1": {
+          "default_revives": 0,
+          "default_skelecog": false,
+          "display_name": "Phase 1 - Factory Battle",
+          "enabled": true,
+          "toon_groups": {
+            "1": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 1,
+                  "suit": "random"
+                }
+              ],
+              "reserve": []
+            },
+            "2": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 7,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "level": 5,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "mh"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 45,
+                  "level": 6,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 75,
+                  "level": 6,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 85,
+                  "level": 7,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 62,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 65,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 100,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 95,
+                  "level": 9,
+                  "suit": "m"
+                }
+              ]
+            },
+            "3": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "mh"
+                },
+                {
+                  "count": 2,
+                  "level": 8,
+                  "suit": "m"
+                },
+                {
+                  "count": 1,
+                  "level": 9,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 45,
+                  "level": 6,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 75,
+                  "level": 6,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 85,
+                  "level": 7,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 62,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 65,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 100,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 95,
+                  "level": 9,
+                  "suit": "m"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 9,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 45,
+                  "level": 5,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                }
+              ]
+            },
+            "4": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "mh"
+                },
+                {
+                  "count": 1,
+                  "level": 8,
+                  "suit": "m"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "level": 11,
+                  "revives": 1,
+                  "suit": "m",
+                  "v2": true
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 45,
+                  "level": 6,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 75,
+                  "level": 6,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 85,
+                  "level": 7,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 62,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 65,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 100,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 95,
+                  "level": 9,
+                  "suit": "m"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 9,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 2,
+                  "join_chance": 45,
+                  "level": 5,
+                  "revives": 1,
+                  "suit": "random",
+                  "v2": true
+                },
+                {
+                  "count": 1,
+                  "join_chance": 85,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 65,
+                  "level": 12,
+                  "suit": "random"
+                }
+              ]
+            }
+          }
+        },
+        "2": {
+          "default_revives": 0,
+          "default_skelecog": true,
+          "display_name": "Phase 2 - Skelecog Battle",
+          "enabled": true,
+          "toon_groups": {
+            "1": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 1,
+                  "suit": "random"
+                }
+              ],
+              "reserve": []
+            },
+            "2": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 35,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 45,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 25,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 35,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 55,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 65,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 85,
+                  "level": 11,
+                  "suit": "random"
+                }
+              ]
+            },
+            "3": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "random"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 1,
+                  "join_chance": 35,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 45,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 25,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 35,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 55,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 65,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 85,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 10,
+                  "suit": "random"
+                }
+              ]
+            },
+            "4": {
+              "active": [
+                {
+                  "count": 1,
+                  "level": 11,
+                  "suit": "mh"
+                },
+                {
+                  "count": 1,
+                  "level": 12,
+                  "suit": "m"
+                },
+                {
+                  "count": 1,
+                  "level": 10,
+                  "suit": "mh"
+                },
+                {
+                  "count": 1,
+                  "level": 13,
+                  "suit": "m"
+                }
+              ],
+              "reserve": [
+                {
+                  "count": 3,
+                  "join_chance": 85,
+                  "level": 8,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 45,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 35,
+                  "level": 12,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 35,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 55,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 65,
+                  "level": 9,
+                  "suit": "random"
+                },
+                {
+                  "count": 2,
+                  "join_chance": 85,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 75,
+                  "level": 10,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 85,
+                  "level": 11,
+                  "suit": "random"
+                },
+                {
+                  "count": 1,
+                  "join_chance": 23,
+                  "level": 13,
+                  "suit": "random"
+                },
+                {
+                  "count": 3,
+                  "join_chance": 15,
+                  "level": 14,
+                  "suit": "random"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "dept": "s",
+      "display_name": "Sellbot VP",
+      "enabled": true
+    }
+  },
+  "enabled": true,
+  "notes": [
+    "Boss cog battle waves are read by the AI server. Restart the AI/server after saving changes.",
+    "Each toon_group is the number of toons on that battle side, normally 1-4.",
+    "Only four active cogs can fight at once. Extra active entries are moved into reserves at 100 percent join chance.",
+    "Reserve join_chance is the percent of enemy HP removed before that reserve cog joins.",
+    "Difficulty ladder: Sellbot VP is the Easy baseline, then Cashbot CFO, Lawbot CJ, and Bossbot CEO scale upward for every toon-group size.",
+    "Field Office phase 1 is the wave fought before the minigame; phase 2 is the boss floor wave. The level 15 final boss and its two Support Bots are added by the game after phase 2 is cleared and are not listed here."
+  ],
+  "version": 1
+}

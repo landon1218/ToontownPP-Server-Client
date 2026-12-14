@@ -22,6 +22,7 @@ cd /d "%~dp0"
 title Toontown Access Keys
 
 set "PYEXE=%LOCALAPPDATA%\Programs\Python\Python313\python.exe"
+if not exist "%PYEXE%" if exist "%~dp0Panda3D-1.11.0-x64\python\ppython.exe" set "PYEXE=%~dp0Panda3D-1.11.0-x64\python\ppython.exe"
 if not exist "%PYEXE%" set "PYEXE=python"
 set "TOOL=%PYEXE% -m tools.client_dist.publish_update"
 

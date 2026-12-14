@@ -91,10 +91,16 @@ Thumbs.db
 /logs/
 /screenshots/
 /useropt.json
-/custom_toon_anims.json
 *.blend1
 
 # ===== Game resources =====
 !/resources/**/*.jpg
 /resources/.toon_anim_cache/
 /resources/Resources tree -f.txt
+
+# ===== Server configuration =====
+!/config/*.json
+# Per-server admin list (see config/admin_book_roles.example.json) and runtime state.
+/config/admin_book_roles.json
+/config/automatic_invasion_registry.json
+!/custom_toon_anims.json

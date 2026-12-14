@@ -1,0 +1,19 @@
+{
+  "__comment": "Copy to admin_book_roles.json and put your account name under admins. 'owner' gets every admin tool.",
+  "admins": {
+    "youraccountname": ["owner"]
+  },
+  "rolePermissions": {
+    "owner": ["all"],
+    "player": ["player"],
+    "gags": ["gags"],
+    "spawns": ["spawns"],
+    "invasions": ["invasions"],
+    "events": ["events"],
+    "districts": ["districts"],
+    "testing": ["testing"],
+    "builder": ["player", "testing"],
+    "event_manager": ["events", "invasions", "districts"],
+    "moderator": ["player", "gags", "events", "invasions"]
+  }
+}

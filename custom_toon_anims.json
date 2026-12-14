@@ -1,0 +1,54 @@
+{
+  "description": "Game-facing custom Toon animation registry. Loaded by ToonAnimUserRegistry from the repo root (cwd). Paths are model-path relative so they resolve from the resources folder. The registry at anim_work/NewAnimations/custom_toon_anims.json is the animation tool's working copy and is NOT in the game's search path; copy entries here (with resource-relative paths) to make them live.",
+  "animations": [
+    {
+      "body": "dgl",
+      "bottom": "shorts",
+      "name": "promotionletter-toss",
+      "parts": {
+        "head": {
+          "rsl": "phase_5/models/char/head_promotionletter-toss"
+        },
+        "legs": {
+          "l": "phase_5/models/char/legs_promotionletter-toss"
+        },
+        "torso": {
+          "ls": "phase_5/models/char/body_promotionletter-toss"
+        }
+      },
+      "phase": "phase_5",
+      "sex": "m",
+      "species": "r",
+      "styles": {
+        "head": "rsl",
+        "legs": "l",
+        "torso": "ls"
+      }
+    },
+    {
+      "body": "dgl",
+      "bottom": "shorts",
+      "name": "scroll_read",
+      "parts": {
+        "head": {
+          "rsl": "phase_5/models/char/head_scroll_read"
+        },
+        "legs": {
+          "l": "phase_5/models/char/legs_scroll_read"
+        },
+        "torso": {
+          "ls": "phase_5/models/char/body_scroll_read"
+        }
+      },
+      "phase": "phase_5",
+      "sex": "m",
+      "species": "r",
+      "styles": {
+        "head": "rsl",
+        "legs": "l",
+        "torso": "ls"
+      }
+    }
+  ],
+  "version": 1
+}

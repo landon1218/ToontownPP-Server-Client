@@ -1,0 +1,27 @@
+{
+    "__comment": "High-level destinations for Toon Bot wandering, keyed by zone id. Low-level movement uses player-style directional input; nodes/pois come from bot_waypoints_auto.json. \"population\" is each playground's share of the travelling (storyline) cast -- residents are sized separately by bot-residents-min/max and still live in every playground, including the ones weighted 0 here.",
+    "2000": {
+        "wanderRadius": 8.0,
+        "microWanderChance": 0.45,
+        "idleSeconds": [
+            2.0,
+            11.0
+        ],
+        "population": 0.2
+    },
+    "1000": {
+        "population": 0.2
+    },
+    "5000": {
+        "population": 0.5
+    },
+    "4000": {
+        "population": 0.1
+    },
+    "3000": {
+        "population": 0.0
+    },
+    "9000": {
+        "population": 0.0
+    }
+}

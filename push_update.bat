@@ -21,6 +21,7 @@ cd /d "%~dp0"
 title Push Toontown Update
 
 set "PYEXE=%LOCALAPPDATA%\Programs\Python\Python313\python.exe"
+if not exist "%PYEXE%" if exist "%~dp0Panda3D-1.11.0-x64\python\ppython.exe" set "PYEXE=%~dp0Panda3D-1.11.0-x64\python\ppython.exe"
 if not exist "%PYEXE%" set "PYEXE=python"
 
 rem The address players connect to. Change it here if your server moves.

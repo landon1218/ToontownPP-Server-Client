@@ -1,0 +1,6 @@
+{
+  "__comment": "Extra word pools for 'typed'-style bot names (merged with the built-in pools in toontown/bots/BotNames.py). typedWhole are used as complete names; otherwise a name is 'typedFirst typedSecond'. Pick-a-name style names come from the official NameMaster parts file automatically.",
+  "typedFirst": [],
+  "typedSecond": [],
+  "typedWhole": []
+}
